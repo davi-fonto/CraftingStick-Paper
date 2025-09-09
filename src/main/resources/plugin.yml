@@ -1,0 +1,5 @@
+main: com.ms.plugins.App
+name: CraftingStick
+version: 1.0.0
+description: Plugin which adds a crafting stick to facilitate crafting.
+api-version: "1.21"
